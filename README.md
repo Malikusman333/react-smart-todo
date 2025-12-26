@@ -1,12 +1,58 @@
-# React + Vite
+# React Smart Todo App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, fully functional **Todo App** built with **React JS** and **Tailwind CSS**.  
+This app is beautiful, responsive, and interactive, featuring a clean UI and **Dark/Light mode support**.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🌟 Features
 
-## Expanding the ESLint configuration
+- Add, Edit, Update, and Delete todos  
+- Mark todos as Completed / Incomplete  
+- Filter todos by **All**, **Active**, or **Completed**  
+- Dark / Light mode toggle with smooth transitions  
+- Persistent data using **LocalStorage**  
+- Responsive and mobile-friendly design  
+- Interactive buttons with hover effects  
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+
+---
+
+## 🚀 Installation
+
+1. **Clone the repository**  
+
+```bash
+git clone https://github.com/Malikusman333/react-smart-todo.git
+Navigate to the project folder
+
+bash
+Copy code
+cd react-smart-todo
+Install dependencies
+
+bash
+Copy code
+npm install
+Run the app in development
+
+bash
+Copy code
+npm run dev
+Open your browser at http://localhost:5173 to see the app.
+
+💻 Usage
+
+Use the input field to add new tasks
+
+Click Edit (✏️) to modify a task
+
+Click Delete (🗑️) to remove a task
+
+Click Check / X to toggle completion
+
+Use Filters (All / Active / Completed)
+
+Toggle Dark/Light mode with the Sun/Moon button
